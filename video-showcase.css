@@ -1,0 +1,40 @@
+.video-work{margin-top:clamp(48px,8vw,88px);padding-top:34px;border-top:1px solid var(--line)}
+.vw-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:22px}
+.vw-kicker{color:var(--a);font:600 12px/1.4 'IBM Plex Mono',monospace;letter-spacing:.08em}
+.vw-title{font:700 clamp(30px,5vw,46px)/1.05 'Chakra Petch',sans-serif;margin:8px 0 10px}
+.vw-intro{max-width:54em;color:var(--mut);font-size:16px}
+.vw-count{flex:none;color:var(--mut);font:500 12px 'IBM Plex Mono',monospace;border:1px solid var(--line);border-radius:99px;padding:8px 11px}
+.vw-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.vw-card{min-width:0;background:var(--card);border:1px solid var(--line);border-radius:6px 20px;overflow:hidden;transition:border-color .22s,transform .22s}
+.vw-card:hover{border-color:var(--a);transform:translateY(-2px)}
+.vw-frame{position:relative;aspect-ratio:16/9;background:linear-gradient(135deg,var(--card),var(--bg));overflow:hidden}
+.vw-poster{display:block;position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:transparent;color:var(--fg);text-align:left;cursor:pointer}
+.vw-poster img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .35s,filter .25s}
+.vw-poster:hover img{transform:scale(1.025);filter:brightness(.82)}
+.vw-play{position:absolute;left:16px;bottom:16px;display:inline-flex;align-items:center;gap:9px;border:1px solid #ffffff80;background:#111c;color:#fff;border-radius:99px;padding:9px 13px;font:600 13px 'IBM Plex Mono',monospace;backdrop-filter:blur(8px)}
+.vw-play::before{content:"▶";font-size:12px;color:var(--a)}
+.vw-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vw-info{padding:15px 17px 17px;display:grid;gap:9px}
+.vw-label{color:var(--a);font:600 12px 'IBM Plex Mono',monospace;letter-spacing:.06em;text-transform:uppercase}
+.vw-info h4{font:700 clamp(18px,2vw,23px)/1.18 'Chakra Petch',sans-serif}
+.vw-credit{color:var(--mut);font-size:14px;line-height:1.5}
+.vw-link{justify-self:start;color:var(--fg);font:600 13px 'IBM Plex Mono',monospace;text-decoration:none;border-bottom:1px solid var(--a);padding:2px 0 4px}
+.vw-link:hover{color:var(--a)}
+.vw-archive{margin-top:22px;border:1px solid var(--line);border-radius:6px 18px;background:color-mix(in srgb,var(--card) 72%,transparent)}
+.vw-archive summary{display:flex;justify-content:space-between;align-items:center;gap:12px;list-style:none;cursor:pointer;padding:16px 18px;font:600 16px 'Chakra Petch',sans-serif}
+.vw-archive summary::-webkit-details-marker{display:none}
+.vw-archive summary::after{content:"＋";color:var(--a);font:500 20px 'IBM Plex Mono',monospace}
+.vw-archive[open] summary::after{content:"−"}
+.vw-archive-count{color:var(--mut);font:500 12px 'IBM Plex Mono',monospace;margin-left:auto}
+.vw-archive-body{padding:0 18px 18px;border-top:1px solid var(--line)}
+.vw-archive-note{color:var(--mut);font-size:14px;margin:14px 0}
+.vw-catalog{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.vw-card-compact .vw-info{padding:11px 12px 13px;gap:7px}
+.vw-card-compact .vw-info h4{font-size:16px;line-height:1.25}
+.vw-card-compact .vw-frame{aspect-ratio:16/9}
+.vw-card-compact .vw-play{left:10px;bottom:10px;padding:7px 10px;font-size:12px}
+.vw-card-compact .vw-link{font-size:12px}
+.vw-card-compact .vw-label{font-size:12px}
+@media(max-width:760px){.vw-head{display:block}.vw-count{display:inline-block;margin-top:14px}.vw-grid{grid-template-columns:1fr}.vw-catalog{grid-template-columns:repeat(2,minmax(0,1fr))}.vw-info{padding:13px 14px 15px}}
+@media(max-width:420px){.vw-catalog{grid-template-columns:1fr}.vw-archive summary{padding:14px;font-size:14px}.vw-archive-body{padding-inline:12px}.vw-count{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.vw-card,.vw-poster img{transition:none}.vw-card:hover{transform:none}}
